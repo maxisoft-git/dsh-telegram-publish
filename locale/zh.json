@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Telegram 发布",
+    "description": "通过 bot 把文本、照片和文件发布到 Telegram 群组或频道：面向 agent 的工具 `telegram_publish` 和面向你的命令 `/tg`。bot token、目标聊天和投递开关在插件自己的设置页面上设置。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

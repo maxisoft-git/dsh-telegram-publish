@@ -1,0 +1,77 @@
+{
+  "name": "dsh-telegram-publish",
+  "version": "0.2.0",
+  "description": "Publishes text, photos and documents into a Telegram group or channel through the Bot API: the telegram_publish tool, the /tg command, and a Settings page.",
+  "type": "module",
+  "license": "MIT",
+  "author": {
+    "name": "maxisoft-git",
+    "url": "https://github.com/maxisoft-git"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/maxisoft-git/dsh-telegram-publish.git"
+  },
+  "homepage": "https://github.com/maxisoft-git/dsh-telegram-publish#readme",
+  "bugs": {
+    "url": "https://github.com/maxisoft-git/dsh-telegram-publish/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "dsh",
+    "cordis",
+    "telegram",
+    "bot",
+    "publish",
+    "notify",
+    "photo",
+    "document",
+    "settings"
+  ],
+  "engines": {
+    "node": ">=22.19.0",
+    "dsh": ">=0.2.2-rc.1"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "assets",
+    "README*.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "SECURITY.md",
+    "SECURITY-AUDIT.md"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
+    }
+  },
+  "scripts": {
+    "test": "node scripts/smoke.mjs && node scripts/smoke-settings.mjs && node scripts/smoke-client.mjs",
+    "verify": "node scripts/verify-bundle.mjs",
+    "smoke": "node scripts/smoke.mjs && node scripts/smoke-settings.mjs && node scripts/smoke-client.mjs"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

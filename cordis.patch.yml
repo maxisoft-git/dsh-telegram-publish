@@ -1,0 +1,18 @@
+# Bundle patch layer: one row loads this package as a Host plugin.
+# The id must be unique across the profile; the name resolves through node.
+- insert:
+    - id: telegram-publish
+      name: 'dsh-telegram-publish'
+      # Create a bot with @BotFather, add it to the group (as an administrator
+      # when the group restricts posting), then fill in the destination here.
+      # Never put the token in this file: keep it in the credential store under
+      # the reference named by tokenRef.
+      config:
+        tokenRef: TELEGRAM_BOT_TOKEN
+        # chatId: '-1001234567890'    # group/supergroup id (negative) or @channelname
+        # format: markdown            # plain | markdown | html
+        # silent: false               # publish without a notification sound
+        # noPreview: false            # disable link previews
+        # pin: false                  # pin every published message
+        # targets:                    # named destinations for the tool's `target`
+        #   news: '-1001234567890'

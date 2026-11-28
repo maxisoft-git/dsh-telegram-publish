@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Telegram publish",
+    "description": "Publish text, photos and documents into a Telegram group or channel through a bot: the telegram_publish tool for the agent and /tg for you. The bot token, destination chat and delivery switches are set on the plugin's own Settings page.",
+    "detail": "docs/DETAIL.md"
+  }
+}
